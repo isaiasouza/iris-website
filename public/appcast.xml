@@ -3,15 +3,23 @@
     <channel>
         <title>Iris Downloader</title>
         <item>
-            <title>3.9.0</title>
-            <pubDate>Sat, 28 Nov 2026 11:18:42 -0400</pubDate>
-            <sparkle:version>101</sparkle:version>
-            <sparkle:shortVersionString>3.9.0</sparkle:shortVersionString>
+            <title>3.9.1</title>
+            <pubDate>Sat, 28 Nov 2026 12:17:13 -0400</pubDate>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>3.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.9.0.dmg"
-                       length="98857824"
+            <description><![CDATA[<h2>O Iris agora funciona com o Claude</h2>
+<ul>
+<li>Peça em português no Claude Code ou no Claude Desktop: o Iris baixa vídeos e áudios do YouTube, Instagram, TikTok e X em MP4 ou MP3.</li>
+<li>O Claude mostra o status, o histórico e onde ficou cada arquivo.</li>
+<li>Veja a fila, pause, retome e cancele downloads pelo Claude.</li>
+<li>Envie arquivos e pastas ao Google Drive.</li>
+<li>Tudo acontece neste Mac, nada fica aberto na internet. Para ligar: Ajustes &gt; Geral &gt; Claude &gt; Conectar ao Claude.</li>
+</ul>]]></description>
+            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.9.1.dmg"
+                       length="99296969"
                        type="application/octet-stream"
-                       sparkle:edSignature="atZB5ZDZVXSKnVeYpxwrp8NTG71BAWfgu1UrzzNwwLorkb49w0UE1q2rLUfqIIxFzhfLpqrtB5bkrDMVwki1BQ=="/>
+                       sparkle:edSignature="LGcD3eXI0SfJyDyL9R4W5W+orOqY3+mnlnmyVL66KbKQ1iukaFvwOJyUAngIdt/2rEYUsODJU3fnOoxfVV1tDg=="/>
         </item>
     </channel>
 </rss>
