@@ -3,24 +3,21 @@
     <channel>
         <title>Iris Downloader</title>
         <item>
-            <title>3.10.0</title>
-            <pubDate>Wed, 02 Dec 2026 09:37:40 -0400</pubDate>
-            <sparkle:version>104</sparkle:version>
-            <sparkle:shortVersionString>3.10.0</sparkle:shortVersionString>
+            <title>3.10.1</title>
+            <pubDate>Wed, 02 Dec 2026 10:19:07 -0400</pubDate>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>3.10.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Pause e retome qualquer transferência</h2>
+            <description><![CDATA[<h2>Correções</h2>
 <ul>
-<li>Todo download e envio tem o botão Pausar e Retomar, em todas as telas: Transferências, Baixar por link e Redes sociais.</li>
-<li>"Pausar tudo" e "Retomar tudo" no topo de Transferências, para a fila inteira de uma vez.</li>
-<li>O que estava pausado continua pausado ao fechar e abrir o Iris, e retoma de onde parou.</li>
-<li>Pausar e retomar também pelo Claude.</li>
-<li>O painel de Transferências mostra a lista em páginas de 200, mais leve com filas grandes.</li>
-<li>O erro do Google Drive (HTTP 403) agora aparece em texto claro.</li>
+<li>Links pessoais do OneDrive (1drv.ms e onedrive.live.com) voltam a baixar, incluindo os links antigos. Pausar e retomar continuam do ponto onde parou.</li>
+<li>Cancelar um download grande agora apaga na hora os pedaços já baixados.</li>
+<li>Arquivos baixados ficam com a permissão normal de leitura, como os do navegador.</li>
 </ul>]]></description>
-            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.0.dmg"
-                       length="99372440"
+            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.1.dmg"
+                       length="99412363"
                        type="application/octet-stream"
-                       sparkle:edSignature="arMayk6DwSyXnEVetuYv+bTM6baesbHO2ww+/yITLD0pUdItrhrnMeMDVj+mRc/O5c02hd/MAOurW4VVlfqJBA=="/>
+                       sparkle:edSignature="4wGoBLSCuUBaM3YMZH5fCIlndMa+6SwdahT2IevNjmCdOvxEGBDkBtHuoUT4TMhF10/CYQQI53owqDFkNLTBBQ=="/>
         </item>
     </channel>
 </rss>
