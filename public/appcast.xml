@@ -3,22 +3,22 @@
     <channel>
         <title>Iris Downloader</title>
         <item>
-            <title>3.10.2</title>
-            <pubDate>Wed, 09 Dec 2026 12:50:37 -0400</pubDate>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>3.10.2</sparkle:shortVersionString>
+            <title>3.10.3</title>
+            <pubDate>Wed, 23 Dec 2026 10:32:22 -0400</pubDate>
+            <sparkle:version>107</sparkle:version>
+            <sparkle:shortVersionString>3.10.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>Correções</h2>
 <ul>
-<li>Google Drive: quando o Google limita os downloads de um arquivo ou deixa de aceitar a permissão do Iris, o app explica o motivo e, se for preciso, pede para autorizar de novo.</li>
-<li>Redes sociais: quando um download demora demais para começar, o app tenta mais uma vez e, se não der, mostra um aviso com o botão Reparar.</li>
-<li>O motor de download das redes sociais se atualiza toda semana e busca a versão mais nova sozinho quando um site muda.</li>
-<li>Pastas com muitos arquivos abrem mais rápido no painel, e os arquivos com falha sempre aparecem.</li>
+<li>O app fica mais leve durante downloads e envios grandes: o progresso é atualizado em intervalos curtos, sem travar a janela.</li>
+<li>O total de uma pasta em envio não volta para trás quando um arquivo termina.</li>
+<li>Licença: se o macOS demorar para liberar a chave guardada, o app tenta de novo e não pede para ativar outra vez. Quando o servidor de licenças está fora do ar, o app avisa e deixa tentar novamente.</li>
+<li>Melhorias nos relatórios de erro de discos externos e do Keychain.</li>
 </ul>]]></description>
-            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.2.dmg"
-                       length="99728955"
+            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.3.dmg"
+                       length="99636305"
                        type="application/octet-stream"
-                       sparkle:edSignature="s9qXNtb9mismQBdR9QBtN+pIw9jv5O8PvbQJAC64lhg+0+xH9jyqtPz+YtDjLH3AjjbLX5T9uDLtR8pkISOHCA=="/>
+                       sparkle:edSignature="Jh6Say6boUIppkp7olfjbabKL4XcO/vljh62LapVnsMuTWZJ/F1EXb/Y628FiwZzw/uHW2csUjuprhpB76UsAA=="/>
         </item>
     </channel>
 </rss>
