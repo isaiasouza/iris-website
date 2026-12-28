@@ -3,22 +3,25 @@
     <channel>
         <title>Iris Downloader</title>
         <item>
-            <title>3.10.3</title>
-            <pubDate>Wed, 23 Dec 2026 10:32:22 -0400</pubDate>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>3.10.3</sparkle:shortVersionString>
+            <title>3.10.4</title>
+            <pubDate>Mon, 28 Dec 2026 19:32:00 -0400</pubDate>
+            <sparkle:version>108</sparkle:version>
+            <sparkle:shortVersionString>3.10.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Correções</h2>
+            <description><![CDATA[<h2>Novidades</h2>
 <ul>
-<li>O app fica mais leve durante downloads e envios grandes: o progresso é atualizado em intervalos curtos, sem travar a janela.</li>
-<li>O total de uma pasta em envio não volta para trás quando um arquivo termina.</li>
-<li>Licença: se o macOS demorar para liberar a chave guardada, o app tenta de novo e não pede para ativar outra vez. Quando o servidor de licenças está fora do ar, o app avisa e deixa tentar novamente.</li>
-<li>Melhorias nos relatórios de erro de discos externos e do Keychain.</li>
+<li>Quando uma atualização termina de baixar, o app mostra o aviso "Atualização pronta: reiniciar agora". Se houver downloads ou envios em andamento, ele avisa antes de reiniciar.</li>
+<li>Mais segurança com o Claude: o app pede sua confirmação antes de o Claude enviar arquivos ao Google Drive e antes de baixar links de sites externos.</li>
+</ul>
+<h2>Correções</h2>
+<ul>
+<li>O app confere se as ferramentas de download estão íntegras antes de usá-las.</li>
+<li>Melhor diagnóstico quando uma atualização automática não consegue ser instalada.</li>
 </ul>]]></description>
-            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.3.dmg"
-                       length="99636305"
+            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.4.dmg"
+                       length="99749568"
                        type="application/octet-stream"
-                       sparkle:edSignature="Jh6Say6boUIppkp7olfjbabKL4XcO/vljh62LapVnsMuTWZJ/F1EXb/Y628FiwZzw/uHW2csUjuprhpB76UsAA=="/>
+                       sparkle:edSignature="vHspD7qI+xYEoKIhPG+oKX9nThZaf8FEccFh31vRfWnwxvJTJd/LQ0/PUGsa8sb/DceYTrre0zrSlhRCv18VDA=="/>
         </item>
     </channel>
 </rss>
