@@ -3,25 +3,21 @@
     <channel>
         <title>Iris Downloader</title>
         <item>
-            <title>3.10.4</title>
-            <pubDate>Mon, 28 Dec 2026 19:32:00 -0400</pubDate>
-            <sparkle:version>108</sparkle:version>
-            <sparkle:shortVersionString>3.10.4</sparkle:shortVersionString>
+            <title>3.10.5</title>
+            <pubDate>Thu, 31 Dec 2026 20:26:40 -0400</pubDate>
+            <sparkle:version>109</sparkle:version>
+            <sparkle:shortVersionString>3.10.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Novidades</h2>
+            <description><![CDATA[<h2>Correções</h2>
 <ul>
-<li>Quando uma atualização termina de baixar, o app mostra o aviso "Atualização pronta: reiniciar agora". Se houver downloads ou envios em andamento, ele avisa antes de reiniciar.</li>
-<li>Mais segurança com o Claude: o app pede sua confirmação antes de o Claude enviar arquivos ao Google Drive e antes de baixar links de sites externos.</li>
-</ul>
-<h2>Correções</h2>
-<ul>
-<li>O app confere se as ferramentas de download estão íntegras antes de usá-las.</li>
-<li>Melhor diagnóstico quando uma atualização automática não consegue ser instalada.</li>
+<li>O painel Transferências não congela mais ao abrir quando há pastas cheias de erros.</li>
+<li>Só a primeira pasta com falha abre sozinha, e mostra 50 arquivos. O resto aparece em "Mostrar mais".</li>
+<li>Os drives compartilhados não somem mais da lista quando o Google falha.</li>
 </ul>]]></description>
-            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.4.dmg"
-                       length="99749568"
+            <enclosure url="https://www.irisdownloader.com.br/IrisDownloader_v3.10.5.dmg"
+                       length="99754772"
                        type="application/octet-stream"
-                       sparkle:edSignature="vHspD7qI+xYEoKIhPG+oKX9nThZaf8FEccFh31vRfWnwxvJTJd/LQ0/PUGsa8sb/DceYTrre0zrSlhRCv18VDA=="/>
+                       sparkle:edSignature="TtbZ+iwbaZBBdW1stsCUDqgvidJoJx7cleP5fvCzApxqU34lY4qZ7IbVtDwoC666VydDkF38RNMrF00XEI/wBw=="/>
         </item>
     </channel>
 </rss>
